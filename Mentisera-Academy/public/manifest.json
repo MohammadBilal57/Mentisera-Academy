@@ -1,0 +1,21 @@
+{
+  "name": "MENTISA Academy",
+  "short_name": "MENTISA",
+  "description": "Pakistan's #1 EdTech solutions provider for teacher license preparation, training, and institutional development.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

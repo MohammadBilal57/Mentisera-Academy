@@ -1,0 +1,106 @@
+{
+  "placeholderImages": [
+    {
+      "id": "opengraph-image",
+      "description": "A vibrant and modern learning environment focused on teacher license training in Pakistan.",
+      "imageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=1200&h=630&fit=crop",
+      "imageHint": "teacher license"
+    },
+    {
+      "id": "hero-background",
+      "description": "A group of diverse teachers in Pakistan collaborating on their teacher license preparation.",
+      "imageUrl": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlZHVjYXRpb24lMjBjb2xsYWJvcmF0aW9ufGVufDB8fHx8MTc2MDk4MjAwN3ww&ixlib=rb-4.1.0&q=80&w=1920",
+      "imageHint": "teacher training"
+    },
+    {
+      "id": "page-hero",
+      "description": "Abstract gradient background for professional page headers about Pakistan education.",
+      "imageUrl": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTE5Mjh8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzMwNTk4MjM3fDA&ixlib=rb-4.0.3&q=80&w=1920",
+      "imageHint": "abstract background"
+    },
+    {
+      "id": "about-summary",
+      "description": "A diverse group of professionals in a bright, modern office space, planning for educational development in Pakistan.",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxlZHVjYXRpb24lMjB0ZWFtfGVufDB8fHx8MTc2MDk4MjAwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "education team"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a confident female professor who completed her teacher license training.",
+      "imageUrl": "https://images.unsplash.com/photo-1560452913-f6d6c26668c6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwcm9mZXNzb3IlMjB3b21hbnxlbnwwfHx8fDE3NjA5MDg3NjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professor woman"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Portrait of a smiling male teacher in a Pakistani classroom after getting his teaching license.",
+      "imageUrl": "https://images.unsplash.com/photo-1577896851231-70ef18881754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWxlJTIwdGVhY2hlcnxlbnwwfHx8fDE3NjA5ODIxMDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "male teacher"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Portrait of a professional training manager in an office, a partner for teacher license programs.",
+      "imageUrl": "https://images.unsplash.com/photo-1573496358961-3c82861ab8f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxwcm9mZXNzaW9uYWwlMjB3b21hbnxlbnwwfHx8fDE3NjA4MzM2MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "partner-eteacher",
+      "description": "Logo for eteacher.pk, an educational partner of MENTISA Academy.",
+      "imageUrl": "https://placehold.co/150x75/f0f9ff/0c4a6e?text=eteacher.pk",
+      "imageHint": "education logo"
+    },
+    {
+      "id": "partner-cyberworld",
+      "description": "Logo for Center of Cyber World Insight(CCWI), a technology partner of MENTISA Academy.",
+      "imageUrl": "https://placehold.co/150x75/f0f9ff/0c4a6e?text=Center+of+Cyber+World+Insight(CCWI)",
+      "imageHint": "tech logo"
+    },
+    {
+      "id": "partner-nitropdf",
+      "description": "Logo for NitroPDF, a document solutions partner.",
+      "imageUrl": "https://placehold.co/150x75/f0f9ff/0c4a6e?text=NitroPDF",
+      "imageHint": "software logo"
+    },
+    {
+      "id": "partner-jotform",
+      "description": "Logo for JotForm, a form-building and data collection partner.",
+      "imageUrl": "https://placehold.co/150x75/f0f9ff/0c4a6e?text=JotForm",
+      "imageHint": "forms logo"
+    },
+    {
+      "id": "partner-liberty",
+      "description": "Logo for Liberty University, an affiliated university partner.",
+      "imageUrl": "https://placehold.co/150x75/f0f9ff/0c4a6e?text=Liberty+University",
+      "imageHint": "university logo"
+    },
+    {
+      "id": "mission-vision",
+      "description": "A team collaborating on a strategy for teacher license training in Pakistan.",
+      "imageUrl": "https://images.unsplash.com/photo-1515187029135-184232431475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlZHVjYXRpb24lMjBwbGFubmluZ3xlbnwwfHx8fDE3Mjg5Njk4MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team planning"
+    },
+    {
+      "id": "social-impact-training",
+      "description": "A group of teachers in a professional development training session for the Pakistan teacher license.",
+      "imageUrl": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWFjaGVyJTIwdHJhaW5pbmd8ZW58MHx8fHwxNzI4OTcwMDQ0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teacher training"
+    },
+    {
+      "id": "women-empowerment-scholarship",
+      "description": "A group of diverse young women in Pakistan learning about EdTech for their teaching careers.",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTE5Mjh8MHwxfHNlYXJjaHwxfHx3b21lbiUyMGxlYXJuaW5nJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzI5MDIzMDY4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "women learning"
+    },
+    {
+      "id": "founder-portrait",
+      "description": "Portrait of Saba Noor, a professional woman and leader in Pakistan's education sector.",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3J0cmFpdCUyMHdvbWFuJTIwcHJvZmVzc2lvbmFsfGVufDB8fHx8MTcyODk2OTQ3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional woman"
+    },
+    {
+      "id": "head-of-academics",
+      "description": "Portrait of Shahid Hussain Soomro, a professional man and leader in Pakistan's education sector.",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTE5Mjh8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBtYW58ZW58MHx8fHwxNzA3ODk5NzM3fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "professional man"
+    }
+  ]
+}

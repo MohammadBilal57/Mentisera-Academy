@@ -1,0 +1,13 @@
+diff --git a/node_modules/@opentelemetry/sdk-trace-base/build/esm/index.js b/node_modules/@opentelemetry/sdk-trace-base/build/esm/index.js
+index 23c6f85..1b6678e 100644
+--- a/node_modules/@opentelemetry/sdk-trace-base/build/esm/index.js
++++ b/node_modules/@opentelemetry/sdk-trace-base/build/esm/index.js
+@@ -14,7 +14,7 @@
+  * limitations under the License.
+  */
+ export * from './common';
+-export * from './BasicTracerProvider';
++export * from './BasicTracerProvider.js';
+ export * from './export/BatchSpanProcessor';
+ export * from './export/ConsoleSpanExporter';
+ export * from './export/InMemorySpanExporter';
